@@ -10,13 +10,13 @@
     "author": "系统",
     "image": "",
     "file": {
-      "name": "自检.txt",
-      "size": 26,
-      "url": "/api/files/7fa84832-48ac-4eaa-937c-25e716db116a.txt",
-      "type": "text/plain"
+      "name": "replacement.bin",
+      "size": 23,
+      "url": "/api/files/f6ba2263-a17a-4dd3-a7e0-514953199f58.bin",
+      "type": "application/octet-stream"
     },
     "createdAt": 1796875129721,
-    "updatedAt": 1796875129721
+    "updatedAt": 1796875135624
   },
   {
     "id": "6708fae8-03e6-4dbc-9f8d-42812047c9bf",
