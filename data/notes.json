@@ -1,20 +1,5 @@
 [
   {
-    "id": "e9dba315-22f9-4b05-a326-c94261819f4a",
-    "title": "置顶自检（临时）",
-    "content": "验证置顶后删除",
-    "tags": [
-      "自检"
-    ],
-    "link": "",
-    "author": "系统",
-    "image": "",
-    "file": null,
-    "pinned": false,
-    "createdAt": 1796875354213,
-    "updatedAt": 1796875363406
-  },
-  {
     "id": "938a7de7-f8c9-43ce-b99c-9310adb249ad",
     "title": "",
     "content": "",
