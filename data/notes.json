@@ -1,24 +1,5 @@
 [
   {
-    "id": "a4758397-459d-470d-95ba-8a1a307fe126",
-    "title": "附件功能自检（临时）",
-    "content": "用于验证附件上传下载，稍后删除",
-    "tags": [
-      "自检"
-    ],
-    "link": "",
-    "author": "系统",
-    "image": "",
-    "file": {
-      "name": "replacement.bin",
-      "size": 23,
-      "url": "/api/files/f6ba2263-a17a-4dd3-a7e0-514953199f58.bin",
-      "type": "application/octet-stream"
-    },
-    "createdAt": 1796875129721,
-    "updatedAt": 1796875135624
-  },
-  {
     "id": "6708fae8-03e6-4dbc-9f8d-42812047c9bf",
     "title": "12.08盘后选股",
     "content": "大盘低开高走 今日选股标的",
