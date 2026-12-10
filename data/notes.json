@@ -13,9 +13,9 @@
       "url": "/api/files/2f4d3824-68c8-4596-b888-489a7128d0d5.pdf",
       "type": "application/pdf"
     },
-    "pinned": false,
+    "pinned": true,
     "createdAt": 1796881505793,
-    "updatedAt": 1796881505793
+    "updatedAt": 1796881516495
   },
   {
     "id": "6708fae8-03e6-4dbc-9f8d-42812047c9bf",
