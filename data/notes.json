@@ -114,9 +114,9 @@
     "author": "yuwhi",
     "image": "/api/uploads/5823d752-decd-4d75-91dd-47bf3e335b56.jpg",
     "createdAt": 1796632659567,
-    "updatedAt": 1797501961862,
+    "updatedAt": 1797501985891,
     "file": null,
-    "pinned": false,
+    "pinned": true,
     "images": [
       "/api/uploads/5823d752-decd-4d75-91dd-47bf3e335b56.jpg"
     ]
